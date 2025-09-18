@@ -116,10 +116,16 @@ export default function App() {
   // );
 
   return (
-    <div>
-      <h1>Proper Plants</h1>
-      <PlantList plants={PLANTS} addToCart={addToCart} />
-      <Cart cart={cart} increment={incrementItem} decrement={decrementItem} />
+    <div className="container">
+      <h1 className="header">Proper Plants</h1>
+
+      <div className="main">
+        <div>
+          <PlantList plants={PLANTS} addToCart={addToCart} />
+        </div>
+
+        <Cart cart={cart} increment={incrementItem} decrement={decrementItem} />
+      </div>
     </div>
   );
 }

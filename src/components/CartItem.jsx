@@ -14,26 +14,23 @@ import React from "react";
 
 export default function CartItem({ item, increment, decrement }) {
   return (
-    <div
-      style={{
-        display: "flex",
-        alignItems: "center",
-        gap: "12px",
-        marginBottom: "8px",
-      }}
-    >
+    <div className="cart-item">
       {/* 3. Render item emoji + name */}
-      <span style={{ fontSize: "24px" }}>{item.image}</span>
-      <span style={{ flexGrow: 1 }}>{item.name}</span>
+      <span className="cart-emoji">{item.image}</span>
+      <span className="cart-name">{item.name}</span>
 
       {/* 3. Render quantity */}
-      <span>Qty: {item.quantity}</span>
+      <span className="cart-qty">Qty: {item.quantity}</span>
 
       {/* 3. Render "-" button */}
-      <button onClick={() => decrement(item.id)}>-</button>
+      <button className="qty-btn" onClick={() => decrement(item.id)}>
+        -
+      </button>
 
       {/* 3. Render "+" button */}
-      <button onClick={() => increment(item.id)}>+</button>
+      <button className="qty-btn" onClick={() => increment(item.id)}>
+        +
+      </button>
     </div>
   );
 }

@@ -6,7 +6,7 @@ import PlantCard from "./PlantCard";
 //    - Receives props: plants (array of all plants) and addToCart (function)
 export default function PlantList({ plants, addToCart }) {
   return (
-    <div>
+    <div className="plant-grid">
       {/* 3. Loop over the plants array passed in as a prop */}
       {plants.map((plant) => (
         // 4. For each plant, render a PlantCard

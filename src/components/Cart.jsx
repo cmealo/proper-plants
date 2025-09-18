@@ -14,7 +14,7 @@ import CartItem from "./CartItem";
 //    - Receives props: cart (array of items), increment, decrement (functions)
 export default function Cart({ cart, increment, decrement }) {
   return (
-    <div style={{ marginTop: "24px" }}>
+    <div className="cart">
       <h2>Cart</h2>
 
       {/* 3. If cart is empty, show a message */}

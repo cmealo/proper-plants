@@ -14,24 +14,18 @@ import React from "react";
 
 export default function PlantCard({ plant, addToCart }) {
   return (
-    <div
-      style={{
-        border: "1px solid #ddd",
-        padding: "12px",
-        borderRadius: "8px",
-        textAlign: "center",
-      }}
-    >
+    <div className="plant-card">
       {/* 3. Render plant emoji */}
-      <div style={{ fontSize: "32px" }}>{plant.image}</div>
+      <div className="plant-emoji">{plant.image}</div>
 
       {/* 3. Render plant name */}
-      <div style={{ marginTop: "6px", fontWeight: "bold" }}>{plant.name}</div>
+      <div className="plant-name">{plant.name}</div>
 
       {/* 3. Render button to add plant to cart */}
       <button
-        onClick={() => addToCart(plant)} // call function with this plant
-        style={{ marginTop: "8px", padding: "6px 12px", cursor: "pointer" }}
+        className="button button-primary"
+        onClick={() => addToCart(plant)} //  call function with this plant
+        aria-label={`Add ${plant.name} to cart`}
       >
         Add to cart
       </button>
