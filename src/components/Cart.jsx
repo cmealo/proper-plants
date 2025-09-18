@@ -8,3 +8,7 @@
 //    - Pass item data, increment, decrement as props
 
 // 4. Export Cart
+
+export default function Cart() {
+  return <div>Cart goes here</div>;
+} // temp placeholder

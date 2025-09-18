@@ -8,3 +8,7 @@
 //    - Pass plant data and addToCart function down as props
 
 // 4. Export PlantList
+
+export default function PlantList() {
+  return <div>Plant list here</div>;
+} // temp placeholder
