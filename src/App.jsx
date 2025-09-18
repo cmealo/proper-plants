@@ -1,10 +1,10 @@
 // 1. Import React, useState, and the plant data
 import React, { useState } from "react";
-import { PLANTS } from "./data.js";
+import PLANTS from "./data.js";
 
 // 2. Import your components (PlantList, Cart)
-import { PlantList } from "./PlantList.jsx";
-import { Cart } from "./Cart.jsx";
+import PlantList from "./components/PlantList";
+import Cart from "./components/Cart";
 
 // 3. Define App component
 export default function App() {
