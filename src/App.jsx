@@ -16,7 +16,41 @@ export default function App() {
   //    - if already in cart, increment quantity
   //    - if not, add with quantity 1
 
+  function addToCart(plant) {
+    setCart((prevCart) => {
+      // check if plant already in cart
+      const exists = prevCart.some((item) => item.id === plant.id);
+      // output will be T or F
+
+      if (exists) {
+        // if exists update with .map
+        return prevCart.map((item) => {
+          if (item.id === plant.id) {
+            // return { ...item, quantity: item.quantity + 1 }; -- dont like shorthand
+            return {
+              id: item.id,
+              name: item.name,
+              image: item.image,
+              quantity: item.quantity + 1,
+            };
+          }
+          return item;
+        });
+      } else {
+        // if not exists → add new item with quantity 1
+        // return [...prevCart, { ...plant, quantity: 1 }]; -- dont liike shorthand
+        return prevCart.concat({
+          id: plant.id,
+          name: plant.name,
+          image: plant.image,
+          quantity: 1,
+        });
+      }
+    });
+  }
+
   // 6. Define function to increment quantity of a cart item
+
   // 7. Define function to decrement quantity of a cart item
   //    - if quantity <= 0, remove it from cart
   // 8. Return JSX:
