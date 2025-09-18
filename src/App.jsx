@@ -19,4 +19,12 @@ export default function App() {
   //    - Render header/title
   //    - Render <PlantList> and pass plants + addToCart function
   //    - Render <Cart> and pass cart + increment/decrement functions
+  // temp just to prove it renders
+  return (
+    <div>
+      <h1>Proper Plants</h1>
+      <PlantList />
+      <Cart />
+    </div>
+  );
 }
