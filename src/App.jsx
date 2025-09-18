@@ -51,6 +51,27 @@ export default function App() {
 
   // 6. Define function to increment quantity of a cart item
 
+  function incrementItem(plantId) {
+    // Update cart state based on its previous value
+    setCart((prevCart) => {
+      // Loop through each item in the cart
+      return prevCart.map((item) => {
+        // If this is the item we want to increment
+        if (item.id === plantId) {
+          // Return a new object with quantity increased by 1
+          return {
+            id: item.id,
+            name: item.name,
+            image: item.image,
+            quantity: item.quantity + 1,
+          };
+        }
+        // Otherwise, return the item unchanged
+        return item;
+      });
+    });
+  }
+
   // 7. Define function to decrement quantity of a cart item
   //    - if quantity <= 0, remove it from cart
   // 8. Return JSX:
